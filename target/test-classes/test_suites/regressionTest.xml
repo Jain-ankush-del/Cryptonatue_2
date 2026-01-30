@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression test suite" parallel="methods" thread-count="5" data-provider-thread-count="8">
+    <test name="Regression Test Desktop">
+        <groups>
+            <define name="Desktop"/>
+        </groups>
+        <classes>
+            <class name="tests.regression.sbs.AuthorsPageTest"/>
+            <!--            <class name="tests.regression.sbs.ContactUsTest"/>-->
+            <class name="tests.regression.sbs.DefaultPageTest"/>
+            <class name="tests.regression.sbs.FullWidthTest"/>
+            <class name="tests.regression.sbs.HomePageTest"/>
+            <!--            <class name="tests.regression.sbs.MultisiteTest"/>-->
+            <class name="tests.regression.sbs.PostPageTest"/>
+            <!--            <class name="tests.regression.sbs.ReviewPageTest"/>-->
+            <!--            <class name="tests.regression.sbs.SearchResultPageTest"/>-->
+
+            <class name="tests.regression.wette.DefaultPageTest"/>
+            <class name="tests.regression.wette.HomePageTest"/>
+            <!--            <class name="tests.regression.wette.ReviewPageTest"/>-->
+            <!--            <class name="tests.regression.wette.SearchResultPageTest"/>-->
+        </classes>
+    </test>
+
+    <test name="Regression Test Mobile">
+        <groups>
+            <define name="Mobile"/>
+        </groups>
+        <classes>
+            <class name="tests.regression.sbs.mobile.DefaultPageMobileTest"/>
+            <class name="tests.regression.sbs.mobile.HomePageMobileTest"/>
+            <class name="tests.regression.sbs.mobile.PostPageMobileTest"/>
+            <!--            <class name="tests.regression.sbs.mobile.ReviewPageMobileTest"/>-->
+
+            <class name="tests.regression.wette.mobile.HomePageMobileTest"/>
+            <!--            <class name="tests.regression.wette.mobile.ReviewPageMobileTest"/>-->
+        </classes>
+    </test>
+</suite>

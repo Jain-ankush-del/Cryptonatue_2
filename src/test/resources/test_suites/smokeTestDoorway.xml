@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke test suite Doorway" parallel="methods" thread-count="4" data-provider-thread-count="8">
+    <test name="Smoke Test FE">
+        <groups>
+            <define name="Desktop"/>
+        </groups>
+        <classes>
+            <class name="tests.smoke.doorway.BrokenImagesTest"/>
+            <class name="tests.smoke.doorway.BrokenLinksTest"/>
+        </classes>
+    </test>
+    <test name="Smoke Test BE">
+        <groups>
+            <define name="Backend"/>
+        </groups>
+        <classes>
+            <class name="tests.smoke.doorway.FinixioAndClickoutOccurrenceOnDoorwayDomainsTest"/>
+        </classes>
+    </test>
+</suite>

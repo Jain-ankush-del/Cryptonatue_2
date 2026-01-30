@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke test suite" parallel="methods" thread-count="5" data-provider-thread-count="8">
+    <test name="Smoke Test FE">
+        <groups>
+            <define name="Desktop"/>
+        </groups>
+        <classes>
+            <class name="tests.smoke.sbs.BrokenImagesTest"/>
+            <class name="tests.smoke.sbs.BrokenLinksTest"/>
+            <class name="tests.smoke.sbs.ConsoleErrorsTest"/>
+            <class name="tests.smoke.sbs.MetaTagTest"/>
+            <class name="tests.smoke.sbs.RobotTxtTest"/>
+            <class name="tests.smoke.sbs.SitemapURLTest"/>
+            <class name="tests.smoke.sbs.WPRocketPluginTest"/>
+
+            <class name="tests.smoke.wette.BrokenImagesTest"/>
+            <class name="tests.smoke.wette.BrokenLinksTest"/>
+        </classes>
+    </test>
+    <test name="Smoke Test BE">
+        <groups>
+            <define name="Backend"/>
+        </groups>
+        <classes>
+            <class name="tests.smoke.sbs.ImagifyPluginSettingsTest"/>
+            <class name="tests.smoke.sbs.InstalledPluginsTest"/>
+            <class name="tests.smoke.sbs.PluginsActivityTest"/>
+
+            <class name="tests.smoke.stpl.SbsOccurrenceOnSTPLTest"/>
+        </classes>
+    </test>
+</suite>
